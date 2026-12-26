@@ -1,3 +1,10 @@
+# [1.26.0](https://github.com/MythEclipse/pr-agent-server/compare/v1.25.1...v1.26.0) (2026-12-26)
+
+
+### Features
+
+* **worker:** upgrade to laravel-rust 0.5 and migrate agent to AI SDK ([#68](https://github.com/MythEclipse/pr-agent-server/issues/68)) ([7f486e6](https://github.com/MythEclipse/pr-agent-server/commit/7f486e64e98c32d15ac3dc77bd4f52d4e85ffc81))
+
 ## Unreleased
 
 ### Features
